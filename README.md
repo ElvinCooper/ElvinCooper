@@ -2,29 +2,38 @@
 
 ### 👋 ¡Hola! Soy Elvin Cooper
 
-💻 **Backend Developer** apasionado por conectar lógica, datos y eficiencia.  
-Me especializo en **Oracle PL/SQL*, **Python**, **Flask**, **Docker** y la automatización de flujos **CI/CD** con Ghtub Actions.
+I'm a Programmer Analyst focused on enterprise systems, Oracle technologies,
+backend development, and legacy system modernization.
 
---
+My core experience includes:
 
-- 🔭 I’m currently working on:  
-  **Business-income-API** - Un API REST para gestionar estadisticos de ingresos de nuegtro con **FastAPI*.
+- Oracle SQL / PL/SQL
+- Oracle Forms & Reports
+- Python
+- FastAPI / Flask
+- REST APIs
+- PostgreSQL
+- Docker
+- Git / GitHub Actions
+- Automated testing with Pytest
 
+### What I focus on
 
-- 👯 I’m currently learning:    
-  **Microservicionhase'), **arquitecura riento a eventos** y desplieguees, espero en la nube con **Render** y **Vercel**.
+I specialize in bridging the gap between legacy enterprise systems
+and modern backend architectures.
 
+My goal is to transform complex business logic from traditional
+Oracle applications into maintainable, scalable and well-integrated
+backend services.
 
-- 👯 I’m looking to collaborate on:   
-proyectos backend con **Python + SQL**, integracion de 'APIs'* o automatización DepOps.
+### Featured Project
 
+**Oracle Business Logic → Modern API**
 
-- 👬 I’m ask about:   Integracion entre **Python y Oracle*, automatización con *Ghtub Actionhs',, o Dokerizacion de proyectos.
+A portfolio management system demonstrating how Oracle database
+logic, PL/SQL procedures and auditing can be integrated with a
+modern FastAPI backend.
 
-
-- 📫 How to reach me:   [![Linkedin](https://img.shields.io/badge/Linkedin-ElvinCooper-blue?style=flat&logo=linkedin])(https://www.linkedin.com/in/elvin-cooper-8a5647b6)
-  [![portolio](https://img.shields.io/badge/Portafolio-Web-green?style=flat&logo=firefox)]).https://www.elvindev.dev/)
-
-
-- ⚡ Fun fact:   
-Me gusta convertir problemas complejos en soluciones simples... y un buen café siempre ayuda ☕.
+- 📫 How to reach me:
+💼 LinkedIn: [[your LinkedIn profile]](https://www.linkedin.com/in/elvin-cooper-8a5647b6)
+🌐 https://www.elvindev.dev
