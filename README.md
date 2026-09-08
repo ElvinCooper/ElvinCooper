@@ -35,5 +35,5 @@ logic, PL/SQL procedures and auditing can be integrated with a
 modern FastAPI backend.
 
 - 📫 How to reach me:
-💼 LinkedIn: [[your LinkedIn profile]](https://www.linkedin.com/in/elvin-cooper-8a5647b6)
+💼 LinkedIn: https://www.linkedin.com/in/elvin-cooper-8a5647b6/
 🌐 https://www.elvindev.dev
