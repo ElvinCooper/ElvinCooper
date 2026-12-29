@@ -1,4 +1,4 @@
-<img width="1536" height="1022" alt="portada_profile" src="https://github.com/user-attachments/assets/e200a7ea-4a25-4b9a-af64-04d12bcfec55" />
+<img width="1536" alt="portada_profile" src="https://raw.githubusercontent.com/ElvinCooper/ElvinCooper/main/images/elvindev-banner.png" />
 
 ### 👋 ¡Hola! Soy Elvin Cooper
 
